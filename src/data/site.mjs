@@ -38,6 +38,10 @@ export const site = {
   formEndpoint: process.env.FORM_ENDPOINT || "",
   // Public server address only. Credentials stay in the backend environment.
   apiUrl: (process.env.API_URL || "").replace(/\/+$/, ""),
+  // The Google Apps Script web app that saves /walk/ registrations to a private Sheet.
+  // Set it with the WALK_ENDPOINT repository variable (see integrations/walk-registrations/README.md).
+  // When empty, the walk form prepares a WhatsApp message instead.
+  walkEndpoint: /^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(process.env.WALK_ENDPOINT || "") ? process.env.WALK_ENDPOINT : "",
   email: websiteSettings.email,
 
   // Donations open WhatsApp with a message ready, addressed to Mbanda Shyaka.
@@ -53,6 +57,7 @@ export const site = {
   },
 
   nav: [
+    { label: "Walk with me", href: "/walk/" },
     { label: "Live journal", href: "/live/" },
     { label: "Journeys", href: "/journeys/" },
     { label: "His story", href: "/his-story/" },

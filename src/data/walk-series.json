@@ -1,0 +1,42 @@
+{
+  "_help": {
+    "what": "Everything the /walk/ page shows about the Kampala weekend walk series. Change it here, then run: node build.mjs",
+    "dates": "One entry per walk. status is open, full or cancelled. Past dates hide themselves. Add or remove entries freely.",
+    "momo": "Leave code and accountName empty until the official campaign account is confirmed. While they are empty the page shows a notice and does not ask for payment.",
+    "disclosure": "Leave empty until the share is agreed in writing with PCI. When set, it is shown beside the payment details and in the FAQ.",
+    "links": "routeMapUrl is a Google My Maps link. whatsappGroupUrl is the community or group invite link shown after registration. venue.mapUrl is the refreshment venue pin."
+  },
+  "name": "Walk with the Walking Rotarian",
+  "registrationOpen": true,
+  "minimumUGX": 25000,
+  "cause": "Walk for Education",
+  "meetingPoint": "Shell Kira",
+  "checkInTime": "6:45 am",
+  "startTime": "7:00 am",
+  "route": "Shell Kira to Kasangati and back",
+  "distanceKm": 13,
+  "shortRoute": "A shorter beginner turnaround, about half the distance. The turnaround point is confirmed in the WhatsApp group before each walk.",
+  "routeMapUrl": "",
+  "venue": {
+    "name": "",
+    "mapUrl": ""
+  },
+  "whatsappGroupUrl": "",
+  "momo": {
+    "code": "",
+    "accountName": "",
+    "network": "MTN Mobile Money"
+  },
+  "disclosure": "",
+  "maxGroupSize": 200,
+  "dates": [
+    { "date": "2026-11-28", "label": "Founding walk", "status": "open", "capacity": 80 },
+    { "date": "2026-12-05", "label": "", "status": "open", "capacity": 150 },
+    { "date": "2026-12-12", "label": "", "status": "open", "capacity": 150 },
+    { "date": "2026-12-19", "label": "Pre-Christmas walk", "status": "open", "capacity": 150 },
+    { "date": "2027-01-09", "label": "New year walk", "status": "open", "capacity": 150 },
+    { "date": "2027-01-16", "label": "", "status": "open", "capacity": 150 },
+    { "date": "2027-01-23", "label": "", "status": "open", "capacity": 150 },
+    { "date": "2027-01-30", "label": "Send-off walk before the Kasese leg", "status": "open", "capacity": 150 }
+  ]
+}

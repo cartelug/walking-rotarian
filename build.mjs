@@ -16,6 +16,7 @@ import { platformPages } from './src/pages/platform.mjs';
 import { platformData } from './src/lib/platform-data.mjs';
 import { shopPage } from './src/pages/shop.mjs';
 import { donatePage } from './src/pages/donate.mjs';
+import { walkPage } from './src/pages/walk.mjs';
 import { shopData } from './src/lib/shop.mjs';
 
 const OUT = path.join(ROOT, process.env.OUT_DIR || "dist");
@@ -55,7 +56,7 @@ const hash = (file) => crypto.createHash("sha1").update(fs.readFileSync(file)).d
 const assetVersion = { css: hash(path.join(OUT, "assets", "main.css")), js: hash(path.join(OUT, "assets", "main.js")), visualsCSS:hash(path.join(OUT,'assets/visuals.css')), platformCSS:hash(path.join(OUT,'assets/platform/platform.css')),platformJS:hash(path.join(OUT,'assets/platform/main.js')) };
 
 // ---- pages ----------------------------------------------------------------
-const pages = [home(), story(), journeysIndex(), fieldNotes(), gallery(), mediaPage(), getInvolved(), privacy(), shopPage(), donatePage()];
+const pages = [home(), story(), journeysIndex(), fieldNotes(), gallery(), mediaPage(), getInvolved(), privacy(), shopPage(), donatePage(), walkPage()];
 pages.push(...platformPages());
 
 const withPages = journeys.filter((j) => j.page).sort((a, b) => b.sortKey - a.sortKey);

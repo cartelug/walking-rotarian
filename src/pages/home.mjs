@@ -23,7 +23,7 @@ export function home(){
    <p class="eyebrow">Mbanda Shyaka / The Walking Rotarian</p>
    <h1 id="hero-h">Every step<br>has a <span>story.</span></h1>
    <p class="wr-opening__intro">One man. A road ahead.<br>A purpose bigger than the miles.</p>
-   <div class="wr-opening__actions">${link('/live/','Follow the journey','button button--clay')}${link('/donate/','Make a difference','wr-text-link')}</div>
+   <div class="wr-opening__actions">${link('/live/','Follow the journey','button button--clay')}${link('/walk/','Walk with me on Saturday','wr-text-link')}</div>
   </div>
   <figure class="wr-opening__portrait">
    <span class="wr-opening__halo" aria-hidden="true"></span>

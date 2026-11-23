@@ -1,4 +1,5 @@
 import {bindDonation} from './donation.js';
+import {bindWalk} from './walk.js';
 import {bindExperience,homepageStoryCard} from './experience.js';
 import {createClient,h,readLocal,writeLocal,toast} from './client.js';
 import {entryCard,renderJournal,renderArchive,renderSaved,renderAtlas,renderCommunity,renderPartners,renderReports,renderSubscription,bindReaderActions} from './readers.js';
@@ -6,6 +7,7 @@ import {renderStudio} from './studio.js';
 import {renderShop} from './shop.js';
 const ctx=createClient();
 bindDonation();
+bindWalk();
 try { localStorage.removeItem('wr.low-data'); } catch {}
 async function start(){
   try{await ctx.load();bindReaderActions(ctx);bindExperience(ctx);

@@ -39,6 +39,7 @@ jobs:
           BASE_PATH: /walking-rotarian
           SITE_URL: https://cartelug.github.io/walking-rotarian
           API_URL: ${{ vars.WALKING_ROTARIAN_API_URL }}
+          WALK_ENDPOINT: ${{ vars.WALK_ENDPOINT }}
       - run: npm test
       - run: node tools/check_site.mjs dist
         env:

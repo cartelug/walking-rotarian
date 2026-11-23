@@ -131,3 +131,15 @@ textarea{font-family:var(--font-body)}
 /* Phone fixes: wrap the journey tool links instead of cutting them off, and give shop size/colour menus a full row. */
 @media(max-width:47.99rem){.wr-section-nav{flex-wrap:wrap;overflow:visible;padding-bottom:0}}
 @media(max-width:30rem){.wr-product__options{grid-template-columns:minmax(0,1fr)}}
+/* Walk with the Walking Rotarian (/walk/) */
+.wr-walk-hero .button{margin-top:.5rem}.wr-walk-next{font-size:1rem!important;max-width:none!important;color:#f1eadb}.wr-walk-next strong{color:#edc58e}
+.wr-walk-steps{background:#fffdf6;padding-block:3rem}.wr-walk-steps h2,.wr-walk-groups h2,.wr-walk-faq h2,.wr-walk-morning h2{font-size:clamp(2.2rem,7vw,3.4rem);line-height:1.04}.wr-walk-explainer{max-width:60rem}
+.wr-walk-morning{background:var(--paper);padding-block:3rem}.wr-walk-schedule{list-style:none;margin:0;padding:0;display:grid;gap:0}.wr-walk-schedule li{display:grid;grid-template-columns:5.5rem minmax(0,1fr);gap:1rem;padding:1rem 0;border-top:1px solid #dce2d3}.wr-walk-schedule time{font-family:var(--font-heading);font-weight:700;color:#8e452b;font-size:.9rem}.wr-walk-schedule p{margin:.25rem 0 0;font-size:.9rem;color:var(--muted)}
+.wr-walk-choice{display:grid;gap:.5rem}.wr-walk-choice label{display:flex!important;align-items:center;gap:.6rem;font-weight:400!important;min-height:44px;padding:.4rem .8rem;border:1px solid #c9d2c0;border-radius:.6rem;background:#faf9f1;cursor:pointer}.wr-walk-choice input{width:1.2rem!important;min-height:0!important;height:1.2rem;accent-color:#173b36;margin:0}
+.wr-walk-register .field--check{margin-bottom:1rem}.wr-walk-register .field--check input{width:1.5rem;min-height:0;height:1.5rem}
+.wr-walk-trap{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.wr-walk-pay{margin:1.5rem 0;border:1px solid #ccd3c1;border-radius:1rem;padding:.4rem 1rem;background:#faf9f1}.wr-walk-pay>div{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:1rem;padding:.75rem 0;border-bottom:1px solid #dce2d3}.wr-walk-pay>div:last-child{border-bottom:0}.wr-walk-pay dt{font-size:.8rem;color:#5c6e5e}.wr-walk-pay dd{margin:0;font-family:var(--font-heading);font-weight:700;overflow-wrap:anywhere}.wr-walk-pay [data-walk-due]{color:#8e452b;font-size:1.3rem}
+.wr-walk-pending,.wr-walk-disclosure{border-left:3px solid #bd5a36;background:#fbf1e8;padding:.9rem 1rem;border-radius:0 .6rem .6rem 0;font-size:.9rem}
+.wr-walk-groups{background:#fffdf6;padding-block:3rem}.wr-walk-groups p{max-width:52ch}
+.wr-walk-faq{padding-block:3rem}.wr-walk-faq details{border-top:1px solid #dce2d3;padding:.4rem 0}.wr-walk-faq details:last-of-type{border-bottom:1px solid #dce2d3}.wr-walk-faq summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-size:1.05rem}.wr-walk-faq details p{margin:.2rem 0 1rem;color:var(--muted)}
+@media(min-width:48rem){.wr-walk-explainer{grid-template-columns:repeat(3,minmax(0,1fr))}.wr-walk-choice{grid-template-columns:repeat(2,minmax(0,1fr))}.wr-walk-steps,.wr-walk-morning,.wr-walk-groups,.wr-walk-faq{padding-block:4.5rem}}
